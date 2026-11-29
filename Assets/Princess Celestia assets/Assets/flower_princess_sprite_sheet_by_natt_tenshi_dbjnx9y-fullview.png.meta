@@ -1,0 +1,550 @@
+fileFormatVersion: 2
+guid: 318c3dc6eb57ac542a3ed9b705afe201
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8525947691442259132
+    second: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_0
+  - first:
+      213: 2180650015288730167
+    second: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_1
+  - first:
+      213: 3327658279707913659
+    second: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_2
+  - first:
+      213: -5536892863606268270
+    second: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_3
+  - first:
+      213: 6188331570995302207
+    second: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_4
+  - first:
+      213: 1538158461999792707
+    second: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_5
+  - first:
+      213: -4213168631203610677
+    second: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_6
+  - first:
+      213: -6357215783314860502
+    second: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_7
+  - first:
+      213: 6282748678530419603
+    second: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_8
+  - first:
+      213: 6964178308389257951
+    second: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_9
+  - first:
+      213: -3823383216326846426
+    second: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_10
+  - first:
+      213: 3441160133300377730
+    second: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_11
+  - first:
+      213: -686020118419383547
+    second: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_12
+  - first:
+      213: 5270225581082696949
+    second: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_13
+  - first:
+      213: 3138907103051009627
+    second: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_14
+  - first:
+      213: 4380891005709859588
+    second: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 40
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 188
+        width: 47
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb44af1c040425670800000000000000
+      internalID: 8525947691442259132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 188
+        width: 47
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7322cb4a2a9334e10800000000000000
+      internalID: 2180650015288730167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_2
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 188
+        width: 47
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbda0ef13973e2e20800000000000000
+      internalID: 3327658279707913659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_3
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 188
+        width: 47
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e5a59b6410923b0800000000000000
+      internalID: -5536892863606268270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_4
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 126
+        width: 47
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3f8281d6ce51e550800000000000000
+      internalID: 6188331570995302207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_5
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 126
+        width: 47
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34242cfb8f2a85510800000000000000
+      internalID: 1538158461999792707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_6
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 126
+        width: 47
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcf3a46c371d785c0800000000000000
+      internalID: -4213168631203610677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_7
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 126
+        width: 47
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a26d2035de1a6c7a0800000000000000
+      internalID: -6357215783314860502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_8
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 64
+        width: 47
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b4cdcb2aec03750800000000000000
+      internalID: 6282748678530419603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_9
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 64
+        width: 47
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2c500164bb5a060800000000000000
+      internalID: 6964178308389257951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_10
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 64
+        width: 47
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 628d5aec83d90fac0800000000000000
+      internalID: -3823383216326846426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_11
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 64
+        width: 47
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 288da90c8e471cf20800000000000000
+      internalID: 3441160133300377730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_12
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 2
+        width: 47
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b57d44654ca76f0800000000000000
+      internalID: -686020118419383547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_13
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 2
+        width: 47
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fc5c9e3e3a932940800000000000000
+      internalID: 5270225581082696949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_14
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 2
+        width: 47
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5e4e4c2163af8b20800000000000000
+      internalID: 3138907103051009627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_15
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 2
+        width: 47
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40b3a03a82d0ccc30800000000000000
+      internalID: 4380891005709859588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 428734c8a0abec24680e08365363beec
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":4.0},"gridSpriteSize":{"x":47.0,"y":62.0},"gridSpriteOffset":{"x":1.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_0: 8525947691442259132
+      flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_1: 2180650015288730167
+      flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_10: -3823383216326846426
+      flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_11: 3441160133300377730
+      flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_12: -686020118419383547
+      flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_13: 5270225581082696949
+      flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_14: 3138907103051009627
+      flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_15: 4380891005709859588
+      flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_2: 3327658279707913659
+      flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_3: -5536892863606268270
+      flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_4: 6188331570995302207
+      flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_5: 1538158461999792707
+      flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_6: -4213168631203610677
+      flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_7: -6357215783314860502
+      flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_8: 6282748678530419603
+      flower_princess_sprite_sheet_by_natt_tenshi_dbjnx9y-fullview_9: 6964178308389257951
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
